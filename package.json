@@ -1,0 +1,1 @@
+{"name":"pdu-architect","private":true,"scripts":{"dev":"next dev","build":"next build --webpack"},"dependencies":{"@fontsource-variable/manrope":"^6.0.1","@fontsource/instrument-serif":"^6.0.1","@tailwindcss/postcss":"^4.3.5","next":"^16.5.3","react":"^19.3.1","react-dom":"^19.3.1","tailwindcss":"^4.3.5"}}
