@@ -383,7 +383,13 @@ function Footer () {
             </>
           )
           return href ? (
-            <a key={i} className='cta' href={href}>
+            <a
+              key={i}
+              className='cta'
+              href={href}
+              target={i === 0 ? '_blank' : undefined}
+              rel={i === 0 ? 'noopener noreferrer' : undefined}
+            >
               {inside}
             </a>
           ) : (
